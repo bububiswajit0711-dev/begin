@@ -1,2 +1,2 @@
 # begin
-setting up the git
+#setting up the git
